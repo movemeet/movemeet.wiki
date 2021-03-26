@@ -2,7 +2,7 @@
  * * *
 
 
-### Anthony
+### Anthony (scrum master)
  * * *
 This week I dived into the development of the backend for the chat of our application. I looked for different ways of doing it and implemented different solutions on mock apps integrating Firebase for easy testing.
 
