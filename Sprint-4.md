@@ -19,7 +19,7 @@ The time to create good tests was a bit underestimated and should be better take
 Next week, I'll probably try to increase the test coverage, and alternate with frontend
 
 
-### Victor
+### Victor (scrum master)
 * * *
 This week, I’ve added markers to the map associated to the activities. The markers are retrieved from a list of activities that is arbitrary for the moment. Each marker has an icon that corresponds to the sport of the activity. On click, the marker brings to the description of the activity (that Jean-Luc and Roxane implemented). 
 
@@ -54,7 +54,7 @@ Again, the time taken for creating good tests and hence improving the code cover
 Next week, I will probably try to integrate additional features to the ProfileActivity (verify email and change password) and probably look for info about how to implement a step counter in Android.
 
 
-### Overall team
+### Overall team 
 * * *
 Overall, there has been a great cohesion, and the stand-up meetings went really well. Everyone was able to do what they wanted to do. Our time estimate was again a bit high, because of the tests. 
 Anthony and Jean-Luc meet Wednesday for fix problem about tests because they have the same pattern for test, and some issue in GitHub. All the team meet Thursday evening for make together the sprint backlog. We also help for merge issue. Victor, Jean-Luc and Roxane have a feature in commune, so they merge the code, and help for modify code and add some test.
