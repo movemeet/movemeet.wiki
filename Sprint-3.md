@@ -10,7 +10,7 @@ My time estimate was a little too much, writing tests for my class was not so ha
 
 Next time, I'll try to pick a harder task, maybe in frontend, to learn more in android studio.
 
-### Jean-Luc
+### Jean-Luc (Scrum master)
 * * *
 I have implemented the home, login and registration pages
 
@@ -34,7 +34,7 @@ logistic rather than implementing more features than required.
 
 
 ## Kepler
-
+* * *
 I implemented a way to communicate with the Firestore backend to remotely manage instances of our Activity data structure.
 
 The time estimate was accurate, as Anthony (who worked with me on basic Firebase integration) and I first had to understand the different services contained in the Firebase toolkit before figuring out a way to implement and test the functions we wanted.
@@ -51,6 +51,7 @@ I have struggled a bit with Git (I had to rewrite my code due to a forced pull t
 Next week, I will try to work on more granular tasks and choose time estimates more wisely.
 
 ### Anthony
+* * *
 This week, I have implemented two activities. The first one allows to register a user in Firebase. The second one is used to log a user in his account. Both activities retrieve data stored in Cloud Firestore.
 
 Together with Kepler we linked Firebase with the app. The time taken to build those functionalities was more or less accurate. However, the time taken for creating tests and setting up pull-requests was a bit underestimated.
