@@ -12,7 +12,7 @@
 
 
 
-### Kepler
+### Kepler (Scrum master)
  * * *
 
 
