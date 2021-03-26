@@ -57,4 +57,4 @@ Next week, I will probably try to integrate additional features to the ProfileAc
 ### Overall team
 * * *
 Overall, there has been a great cohesion, and the stand-up meetings went really well. Everyone was able to do what they wanted to do. Our time estimate was again a bit high, because of the tests. 
-
+Anthony and Jean-Luc meet Wednesday for fix problem about tests because they have the same pattern for test, and some issue in GitHub. All the team meet Thursday evening for make together the sprint backlog. We also help for merge issue. Victor, Jean-Luc and Roxane have a feature in commune, so they merge the code, and help for modify code and add some test.
