@@ -65,3 +65,7 @@ We implemented almost all user stories in this sprint. This first sprint is for 
 Our time estimates were too high for some coding parts, but we lost a lot of time in some tests and for understanding how to merge conflicts.
 
 We did a standup meeting Monday, it  was enough, and Kepler and Anthony worked together in Firebase.
+
+We mismanaged our time a bit in relation to the time needed for the pull requests and merges. So we spent a lot of time on Thursday night to help each other to merge the work done.
+
+On the Human side, due to the particular conditions of the semester, we had to get to know each other but the feeling quickly passed and we quickly had a very good team cohesion.
