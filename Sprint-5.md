@@ -8,7 +8,7 @@ This week I dived into the development of the backend for the chat of our applic
 
 After quite a lot of research, I finally agreed on a way to implement it using Firebase Realtime Database. Despite a mock version of the chat, I had nothing to merge into the main branch this week.
 
-Next week, I am going to finalize the implementation of the chat backend and implement its real functionality.
+Next week, I will try to begin to code earlier on to have then more time to test my features, make useful pull request reviews and organise other SDP parts with my colleagues (such as informing and helping them with their tasks).
 
 
 ### Jean-Luc
