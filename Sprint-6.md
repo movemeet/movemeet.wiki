@@ -33,6 +33,9 @@ Next week, I hope to finalize this activity to be able to integrate the feature 
 ### Mark
 * * *
 
+This week, due to the heavy workload with some other courses, I couldn't work on a different part of the app as I anticipated in the last Sprint. Nevertheless, I was able to polish my code for the distance calculation and cover interesting edge cases in my test suite. Hopefully, this will allow for a smoother integration of these features in the end product.
+
+Next week, I am hoping that I will take the workload of other courses into account and provide more accurate time estimates.
 
 
 ### Roxane
