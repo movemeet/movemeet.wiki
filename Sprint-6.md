@@ -4,7 +4,11 @@
 
 ### Anthony
  * * *
+This week I implemented a basic chat backend with Firebase Realtime Database based on online tutorials that I watched and read. By the end of the week I will have implemented a fully working chat for our app.
 
+Next week, during the holiday (if not before), I will polish the chat and, for instance, ensure that each activity has its own chat.
+
+This week I begun to make regular commits as soon as I did some progress in my branch. This is a trend that I will keep for the weeks to come. I will also try to make constructive pull request reviews by focusing on the work done by people implementing similar features to mine (e.g. currently: Roxane).
 
 
 ### Jean-Luc
