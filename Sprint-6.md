@@ -18,7 +18,11 @@ This week I begun to make regular commits as soon as I did some progress in my b
 
 ### Kepler (Scrum master)
  * * *
+This week I kept working on the GPS recording activity, mainly reviewing the code I had already written to try and make it more modular, and trying to find ways to test it properly.
 
+This has proved harder than anticipated, as running the tests on Cirrus and on the emulator does not yield the same results. Testing has unfortunately taken up most of the time I had allocated this week, but attempting many different methods may save me time in the future.
+
+Next week, I hope to finalize this activity to be able to integrate the feature into our app.
 
 
 ### Mark
@@ -42,4 +46,4 @@ I had a lot of work this week, because of the other class. So I will work for fi
 * * *
 At the very beginning of this sprint, Jean-Luc, Roxane and Anthony took the time to move all the sprint summaries in the repo wiki to facilitate the editing process and to avoid having to create a new branch each time to integrate our Markdown with our main branch.
 Due to many of us having midterms and project deadlines, we did not make as much progress as we had in previous weeks, but nonetheless held
-a meeting on Tuesday to keep the team up-to-date.
+a meeting on Tuesday to keep the team up-to-date. In the end, despite our efforts, we were unable to make much progress this sprint and decided to extend it into next week.
