@@ -14,6 +14,11 @@ This week I begun to make regular commits as soon as I did some progress in my b
 ### Jean-Luc
 * * *
 
+This week, due to  some midterm in other courses, I didn't make as much progress as I would have liked. However, I was still able to implement the participant limit for an activity so that it would be effective.
+
+For the holidays, I will finish some test on this part and work on the main activity to have a sidenav bar and a more user friendly interface. 
+I will also take the opportunity to focus on some reviews to make them useful.
+
 
 
 ### Kepler (Scrum master)
