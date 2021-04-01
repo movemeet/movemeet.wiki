@@ -52,5 +52,6 @@ For the holidays, I intend to resolve the different problems that I stated above
 ### Overall team
 * * *
 At the very beginning of this sprint, Jean-Luc, Roxane and Anthony took the time to move all the sprint summaries in the repo wiki to facilitate the editing process and to avoid having to create a new branch each time to integrate our Markdown with our main branch.
+
 Due to many of us having midterms and project deadlines, we did not make as much progress as we had in previous weeks, but nonetheless held
 a meeting on Tuesday to keep the team up-to-date. In the end, despite our efforts, we were unable to make much progress this sprint and decided to extend it into next week.
