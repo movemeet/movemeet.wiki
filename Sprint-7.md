@@ -1,24 +1,10 @@
-## Summary for week 5
+## Summary for week 3
  * * *
-
-
-### Anthony
- * * *
-
-
-### Jean-Luc
-* * *
-
-
-### Kepler (Scrum master)
- * * *
-
-
-### Mark
-* * *
-
 
 ### Roxane
+* * *
+
+### Jean-Luc 
 * * *
 
 
@@ -26,6 +12,17 @@
 * * *
 
 
+## Kepler
+* * *
+
+### Mark
+* * *
+
+
+### Anthony
+* * *
+
 
 ### Overall team
 * * *
+
