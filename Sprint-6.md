@@ -10,6 +10,8 @@ Next week, during the holiday (if not before), I will polish the chat and, for i
 
 This week I begun to make regular commits as soon as I did some progress in my branch. This is a trend that I will keep for the weeks to come. I will also try to make constructive pull request reviews by focusing on the work done by people implementing similar features to mine (e.g. currently: Roxane).
 
+During the Easter holidays, I did two additional meetings with Jean-Luc and Roxane on the 4th and 6th of April to work together, exchange information and create a test for the chat. I did two useful pull request reviews (on the 7th of April for JL (Navigation Drawer in MainActivity) and on the 10th of April for Victor (map fragment and sport activity selection directly on the map))
+
 
 ### Jean-Luc
 * * *
