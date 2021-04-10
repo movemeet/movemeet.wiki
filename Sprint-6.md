@@ -58,3 +58,8 @@ At the very beginning of this sprint, Jean-Luc, Roxane and Anthony took the time
 
 Due to many of us having midterms and project deadlines, we did not make as much progress as we had in previous weeks, but nonetheless held
 a meeting on Tuesday to keep the team up-to-date. In the end, despite our efforts, we were unable to make much progress this sprint and decided to extend it into next week.
+
+
+### Additional work done during the Easter holidays
+* * *
+During our week off, we had several meetings to update and collaborate on tests that didn't pass (among others of the screen size of the emulator used by Cirrus). Jean-Luc, Roxane and Anthony met for example on the 4th and the 6th of April and Victor also met Jean-Luc regularly during the week to exchange information about the map fragment.
