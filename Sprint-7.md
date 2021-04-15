@@ -62,4 +62,4 @@ I didn't manage to make the cache fully work, mainly because it was more complic
 
 The team has advanced greatly since our previous Sprint. Many of the functionalities that we worked on were finally integrated into the main branch and are now available to the users.
 
-The Daily Meetings were very productive: we were able to present our work and collaborate on merging our code. However, we have had some issues with the test coverage: we will be sure to work on it more in the upcoming Sprints.
+The Stand-up Meetings were very productive: we were able to present our work and collaborate on merging our code. However, we have had some issues with the test coverage: we will be sure to work on it more in the upcoming Sprints.
