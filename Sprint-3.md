@@ -20,7 +20,7 @@ the estimated time was slightly higher than the real time but fortunately becaus
 Next time, I'll try to take a harder task because even if this one was very interesting, it lacked a bit of challenge
 
 
-## Kepler
+### Kepler
 * * *
 I implemented a way to communicate with the Firestore backend to remotely manage instances of our Activity data structure.
 
