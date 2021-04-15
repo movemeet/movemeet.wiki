@@ -35,6 +35,11 @@ Next week, I will accomplish the second task, and review some old tests to make 
 
 ### Anthony
 * * *
+This week I refactored the some of the files for the chat feature by creating among others a MessageAdapter class. I also implemented the possibility to send pictures via the chat. Finally, I restructured our Firebase Realtime Database so that it can store the different chats (corresponding to the different sport activities). My last contribution was in fact to make sure that each created sport activity has its own dedicated chat.
+
+On Wednesday, I also helped Roxane for retrieving the full name of a user for setting the name of the organiser in the description of the sports activity. On Thursday, I had an extra meeting with Jean-Luc to discuss the “goToChat” method that generates an error on his side.
+
+Next week I will try to begin to code earlier, during the weekend already, so that I have then more time to allocate for extra meetings with specific teammates with whom important pieces of information must be exchanged. With this, I would also have more time for the pull request reviews.
 
 
 ### Overall team
