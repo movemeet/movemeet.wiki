@@ -14,6 +14,12 @@ Next week I will try to begin to code earlier, during the weekend already, so th
 ### Jean-Luc 
 * * *
 
+This week I finished the navigation with a clean menu and the integration of some Firebase functions. It took much longer than expected because of unexpected bugs.
+
+A meeting with anthony was very useful to debug a problem with the chat, thanks to him !
+
+Next week, I will certainly try to fix some security issues that couldn't really be fixed this week, especially on the access to the page when a user is not logged in.
+
 
 ### Kepler
 * * *
