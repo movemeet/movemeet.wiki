@@ -24,7 +24,7 @@ Unfortunately, as I was working on the first task, many problems arose when atte
 Next week, I will accomplish the second task, and review some old tests to make sure they do not rely on feeble assumptions.
 
 
-### Mark
+### Mark (Scrum master)
 * * *
 
 
