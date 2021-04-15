@@ -15,7 +15,11 @@ For next week I hope the chat will be completely done.
 
 ### Victor
 * * *
+This week I've worked on two things. Firstly, try to optimize how the activities are fetched from the database. It is useless to always fetch all activities everytime the user launches the map fragment. Now, he will only fetch all the activities when he starts the app. When he goes on the map, a new method "updateListActivities" will compare the size of the local activities list and the database to fetch only the newly added activities. To achieve this, I had to add an attribute "createdAt" to the activity class, so that we could order the database by their date of creation. 
+Secondly, I've started working on the cache. This took longer than expected because I had to understand how to handle multiple permissions at the same time (i.e when the user launches the app). I also had to figure how to check if internet is connected, in a way to retrieve activities from cache instead of doing it from the database. 
+I also added a few sports.
 
+I didn't manage to make the cache fully work, mainly because it was more complicated than I thought so, and also because I faced many different problems that I first wanted to resolve before continuing. I intend to finish that next week.
 
 ### Kepler
 This week, I was tasked with making sure activities created during tests were deleted afterwards, since they were clogging up the database up to now. I was also charged with attaching the GPS recording data to a specific running activity in the backend, such that it could be displayed later as part of that activity's description.
