@@ -19,7 +19,7 @@
 * * *
 
 
-### Roxane
+### Roxane (Scrum master)
 * * *
 
 
