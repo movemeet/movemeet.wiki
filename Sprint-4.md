@@ -47,7 +47,7 @@ This week the time estimation was good.
 Next week, I will choose a task in backend, because I make front end this week.
 
 
-### Victor (scrum master)
+### Victor (Scrum master)
 * * *
 This week, I’ve added markers to the map associated to the activities. The markers are retrieved from a list of activities that is arbitrary for the moment. Each marker has an icon that corresponds to the sport of the activity. On click, the marker brings to the description of the activity (that Jean-Luc and Roxane implemented). 
 
