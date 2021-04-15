@@ -1,6 +1,33 @@
 ## Summary for week 7
  * * *
 
+
+### Anthony
+* * *
+This week I refactored the some of the files for the chat feature by creating among others a MessageAdapter class. I also implemented the possibility to send pictures via the chat. Finally, I restructured our Firebase Realtime Database so that it can store the different chats (corresponding to the different sport activities). My last contribution was in fact to make sure that each created sport activity has its own dedicated chat.
+
+On Wednesday, I also helped Roxane for retrieving the full name of a user for setting the name of the organiser in the description of the sports activity. On Thursday, I had an extra meeting with Jean-Luc to discuss the “goToChat” method that generates an error on his side. I did two useful pull request reviews for Roxane and Jean-Luc.
+
+Next week I will try to begin to code earlier, during the weekend already, so that I have then more time to allocate for extra meetings with specific teammates with whom important pieces of information must be exchanged. With this, I would also have more time for the pull request reviews.
+
+
+### Jean-Luc 
+* * *
+
+
+### Kepler
+* * *
+This week, I was tasked with making sure activities created during tests were deleted afterwards, since they were clogging up the database up to now. I was also charged with attaching the GPS recording data to a specific running activity in the backend, such that it could be displayed later as part of that activity's description.
+
+Unfortunately, as I was working on the first task, many problems arose when attempting to run previously functioning tests locally. Several of these issues were due to improper handling of authentification and other persistent states when running the tests, meaning that we were not starting from a blank state for every test class when run in sequence. Therefore, my time this week was dedicated to finding these situation and refactoring test code to make it more robust.
+
+Next week, I will accomplish the second task, and review some old tests to make sure they do not rely on feeble assumptions.
+
+
+### Mark
+* * *
+
+
 ### Roxane
 * * *
 This week I fix some problem/bug in the description of the activity and the creation of the activity. I also work on the chat, for add profile picture in messages.
@@ -8,9 +35,6 @@ This week I fix some problem/bug in the description of the activity and the crea
 The time estimate was good. I have to work with Firebase, it was the first time so I took some time for understand and Anthony help me.
 
 For next week I hope the chat will be completely done. 
-
-### Jean-Luc 
-* * *
 
 
 ### Victor
@@ -20,26 +44,6 @@ Secondly, I've started working on the cache. This took longer than expected beca
 I also added a few sports.
 
 I didn't manage to make the cache fully work, mainly because it was more complicated than I thought so, and also because I faced many different problems that I first wanted to resolve before continuing. I intend to finish that next week.
-
-### Kepler
-This week, I was tasked with making sure activities created during tests were deleted afterwards, since they were clogging up the database up to now. I was also charged with attaching the GPS recording data to a specific running activity in the backend, such that it could be displayed later as part of that activity's description.
-
-Unfortunately, as I was working on the first task, many problems arose when attempting to run previously functioning tests locally. Several of these issues were due to improper handling of authentification and other persistent states when running the tests, meaning that we were not starting from a blank state for every test class when run in sequence. Therefore, my time this week was dedicated to finding these situation and refactoring test code to make it more robust.
-
-Next week, I will accomplish the second task, and review some old tests to make sure they do not rely on feeble assumptions.
-* * *
-
-### Mark
-* * *
-
-
-### Anthony
-* * *
-This week I refactored the some of the files for the chat feature by creating among others a MessageAdapter class. I also implemented the possibility to send pictures via the chat. Finally, I restructured our Firebase Realtime Database so that it can store the different chats (corresponding to the different sport activities). My last contribution was in fact to make sure that each created sport activity has its own dedicated chat.
-
-On Wednesday, I also helped Roxane for retrieving the full name of a user for setting the name of the organiser in the description of the sports activity. On Thursday, I had an extra meeting with Jean-Luc to discuss the “goToChat” method that generates an error on his side. I did two useful pull request reviews for Roxane and Jean-Luc.
-
-Next week I will try to begin to code earlier, during the weekend already, so that I have then more time to allocate for extra meetings with specific teammates with whom important pieces of information must be exchanged. With this, I would also have more time for the pull request reviews.
 
 
 ### Overall team
