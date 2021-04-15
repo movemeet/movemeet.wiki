@@ -27,6 +27,11 @@ Next week, I will accomplish the second task, and review some old tests to make 
 ### Mark (Scrum master)
 * * *
 
+This week I worked with Victor on integrating the DistanceCalculator into the map in order to make this functionality accessible to the user. 
+
+My time estimate was not very realistic, since I have misjudged the difficulty of linking the back-end capabilities with the front-end of the app. 
+
+Next week, I hope to take this into account when estimating my workload.
 
 ### Roxane
 * * *
@@ -49,3 +54,6 @@ I didn't manage to make the cache fully work, mainly because it was more complic
 ### Overall team
 * * *
 
+The team has advanced greatly since our previous Sprint. Many of the functionalities that we worked on were finally integrated into the main branch and are now available to the users.
+
+The Daily Meetings were very productive: we were able to present our work and collaborate on merging our code. However, we have had some issues with the test coverage: we will be sure to work on it more in the upcoming Sprints.
