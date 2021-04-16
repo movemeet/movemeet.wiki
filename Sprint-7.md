@@ -4,7 +4,7 @@
 
 ### Anthony
 * * *
-This week I refactored the some of the files for the chat feature by creating among others a MessageAdapter class. I also implemented the possibility to send pictures via the chat. Finally, I restructured our Firebase Realtime Database so that it can store the different chats (corresponding to the different sport activities). My last contribution was in fact to make sure that each created sport activity has its own dedicated chat.
+This week I refactored the some of the files for the chat feature by creating among others a MessageAdapter class. I also implemented the possibility to send pictures via the chat. Finally, I restructured our Firebase Realtime Database so that it can store the different chats (corresponding to the different sport activities). My last contribution was in fact to make sure that each created sport activity has its own dedicated chat. Finally, I also wrote a first version of the README.
 
 On Wednesday, I also helped Roxane for retrieving the full name of a user for setting the name of the organiser in the description of the sports activity. On Thursday, I had an extra meeting with Jean-Luc to discuss the “goToChat” method that generates an error on his side. I did two useful pull request reviews for Roxane and Jean-Luc. As I faced issues while merging my code (I was the last one to merge with the main branch), Jean-Luc and Roxane helped me to resolve some of the conflicts, many thanks to them!
 
