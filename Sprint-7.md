@@ -6,9 +6,9 @@
 * * *
 This week I refactored the some of the files for the chat feature by creating among others a MessageAdapter class. I also implemented the possibility to send pictures via the chat. Finally, I restructured our Firebase Realtime Database so that it can store the different chats (corresponding to the different sport activities). My last contribution was in fact to make sure that each created sport activity has its own dedicated chat.
 
-On Wednesday, I also helped Roxane for retrieving the full name of a user for setting the name of the organiser in the description of the sports activity. On Thursday, I had an extra meeting with Jean-Luc to discuss the “goToChat” method that generates an error on his side. I did two useful pull request reviews for Roxane and Jean-Luc.
+On Wednesday, I also helped Roxane for retrieving the full name of a user for setting the name of the organiser in the description of the sports activity. On Thursday, I had an extra meeting with Jean-Luc to discuss the “goToChat” method that generates an error on his side. I did two useful pull request reviews for Roxane and Jean-Luc. As I faced issues while merging my code (I was the last one to merge with the main branch), Jean-Luc and Roxane helped me to resolve some of the conflicts, many thanks to them!
 
-Next week I will try to begin to code earlier, during the weekend already, so that I have then more time to allocate for extra meetings with specific teammates with whom important pieces of information must be exchanged. With this, I would also have more time for the pull request reviews.
+My time estimate for this sprint was correct. Next week I will try to begin to code earlier, during the weekend already, so that I have then more time to allocate for extra meetings with specific teammates with whom important pieces of information must be exchanged. With this, I would also have more time for the pull request reviews.
 
 
 ### Jean-Luc 
@@ -16,7 +16,7 @@ Next week I will try to begin to code earlier, during the weekend already, so th
 
 This week I finished the navigation with a clean menu and the integration of some Firebase functions. It took much longer than expected because of unexpected bugs.
 
-A meeting with anthony was very useful to debug a problem with the chat, thanks to him !
+A meeting with Anthony was very useful to debug a problem with the chat, thanks to him !
 
 Next week, I will certainly try to fix some security issues that couldn't really be fixed this week, especially on the access to the page when a user is not logged in.
 
