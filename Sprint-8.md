@@ -13,6 +13,11 @@ As I imposed myself, I wanted to begin to code earlier on, but again this was no
 
 ### Jean-Luc 
 * * *
+This week I added a little security to our application by redirecting users who are not logged in to the login screen if they land on a page that requires a login.
+
+Thanks to previous Kepler tricks, the changes in the tests caused by this security were relatively easy to make. So I was able to take some time to rework the tests and increase the coverage
+
+Next week, I hope to be able to work on the tests again and maybe do some frontend work 
 
 
 ### Kepler
