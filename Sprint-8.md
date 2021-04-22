@@ -17,7 +17,7 @@ This week I added a little security to our application by redirecting users who 
 
 Thanks to previous Kepler tricks, the changes in the tests caused by this security were relatively easy to make. So I was able to take some time to rework the tests and increase the coverage
 
-Next week, I hope to be able to work on the tests again and maybe do some frontend work 
+Next week, I hope to be able to work on the tests again and maybe do some frontend work. I will also try to keep more time for reviews !
 
 
 ### Kepler
