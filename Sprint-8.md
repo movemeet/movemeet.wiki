@@ -60,5 +60,5 @@ For next week, I intend to finish what I've been working on, and maybe start wor
 
 ### Overall team
 * * *
-We make a stand up meeting on Monday, we explain our task and we discussed to find out how to resolve an error in the main branch.
+We made a stand up meeting on Monday, we explained our task and we discussed to find out how to resolve an error in the main branch.
 We also plan a meeting Thursday evening for make the scrum board and help those who have problems to merge.
