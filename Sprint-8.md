@@ -23,11 +23,10 @@ I managed to implement the interface for both the Firestore and Realtime Databas
 Next week, I will start replacing the old code with the new one, and will have to ask my team members about how the messaging system works in Realtime Database.
 * * *
 ### Mark
-* * *
-
 This week, I have moved to working on a different part of the codebase: the Workouts. I have started by modeling the main classes corresponding to this feature and have already begun by implementing some of the most basic features.
 
 Next week, I hope to discuss my ideas with my teammates and working on the graphical aspects of this feature.
+* * *
 
 
 ### Roxane (Scrum master)
