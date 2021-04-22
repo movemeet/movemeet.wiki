@@ -36,7 +36,14 @@ Next time I will finish the profile image and add some tests.
 
 ### Victor
 * * *
-
+This week, I've resolved some problems from last week's tests to merge my branch with the main. Before, user fetched all activities from DB to local everytime he went to the map. It was not optimized and buggy as the list contained duplicates. Now, the user fetches all activites only when he launches the home screen (list is cleared on creation to avoid duplications). The list ist is updated when accessing the map, by comparing the size of local and DB, to fetch the diff number of newly added activities. To order by date, activities now have a new attribute date on creation. I also added a few sports, and the corresponding icons. When the user is already logged in, clicking on "sign in" button brings him directly to the main activity.
+Finally, I've started working on improving some tests. 
+By doing that, I noticed a concerning problem. Although the map is tested, it appears in code climate as none of its callbacks methods are called. I've 
+tested it on my own device, and the tests are passing, which means that the map is tested, and I couldn't understand why the coverage is not
+counted. This is concerning as it greatly lowers to overall coverage. 
+I've also started working on updating the location of the user in real time.
+As seen during the last weekly meeting, the Firebase already has a cache for the objects when they are fetched offline, so we've decided that it would be better to focus on another type of caching: the activity pictures.
+For next week, I intend to finish what I've been working on, and maybe start working on the cache as well.
 
 ### Overall team
 * * *
