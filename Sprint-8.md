@@ -24,8 +24,11 @@ Next week, I will start replacing the old code with the new one, and will have t
 
 ### Roxane (Scrum master)
 * * *
+This week, I work in the main page for unregistered user, and the profile image of user in chat. I also have to add organizer name in activity description, but Anthony need this feature for his task, so he did it.
 
+I am not really comfortable with Firebase, because I do a lot of front end, so I spend a lot of time in little error, so I have to learn more how to use Firebase.
 
+Next time I will finish the profile image and add some tests.
 
 ### Victor
 * * *
@@ -33,3 +36,5 @@ Next week, I will start replacing the old code with the new one, and will have t
 
 ### Overall team
 * * *
+We make a stand up meeting on Monday, we explain our task and we discussed to find out how to resolve an error in the main branch.
+We also plan a meeting Thursday evening for make the scrum board and help those who have problems to merge.
