@@ -13,8 +13,9 @@ This week, I finally hadn’t the time to extend a lot our test suite. Next week
 
 ### Jean-Luc 
 * * *
+This week I worked on improving our graphic design for the activity descriptions page.
 
-
+I thought it would be quite fast but there were many subtleties in the layout that slowed me down. So I spent a lot more time than expected and it filled my week. Moreover, I discovered during my tests some bugs in the graphical behaviors of the application that make it not a standard android application. So I started to solve them and next week, I'll probably continue to solve them to make our application look as close as possible to a native android application.
 
 ### Kepler
 This week, I began rewriting the parts of our app that used Firebase, so that they would access the backend through the generic interface I created last week. 
