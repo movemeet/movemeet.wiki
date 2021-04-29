@@ -17,6 +17,11 @@ This week, I finally hadn’t the time to extend a lot our test suite. Next week
 
 
 ### Kepler
+This week, I began rewriting the parts of our app that used Firebase, so that they would access the backend through the generic interface I created last week. 
+
+One of the main purposes of this rewrite was to have Firebase-independent tests, i.e. be able to mock the backend such that we did not interact with our actual database during testing. For this reason, I had to also adapt tests. However, I made little progress as I encountered several problems related to the structure of our code itself. Some of our accesses to the backend are not visible outside of the function calls and therefore being able to mock the instance. I would say that I underestimated the amount of time it would take to fix this issue.
+
+Due to problems that were highlighted by the code review, we have decided that I would keep going in the direction of rewriting old backend code and adapting old tests, since I am familiar with both Firebase and the new interface. 
 * * *
 
 
