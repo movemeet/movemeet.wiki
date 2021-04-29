@@ -8,7 +8,7 @@ First of all, we tried with Roxane and Jean-Luc on Friday 23rd of April to fix t
 
 On Wednesday, I questioned Kepler about the Activity class for modifying its constructor in order to integrate the additional field “documentPath”. Here, Kepler gave me a thorough explanation about “constructor overloading”, that was very kind of him! Apart from that I did a couple of pull requests on Thursday for Victor, Roxane and Jean-Luc.
 
-This week, I finally hadn’t the time to extend a lot our test suite. Next week I will try to create more tests (probably using the interface created by Kepler) to improve our code coverage.
+This week my time estimate was pretty correct and I was able to complete all my tasks. Next week I will either continue to add functionalities to our chat or to focus on the local cache feature. Additionally, I will check what tests need to be made to further improve our code coverage.
 
 
 ### Jean-Luc 
@@ -55,7 +55,7 @@ Next week, I intend to finish the cache, and add some tests.
 ### Overall team
 * * *
 On Friday morning, right after the end of the meeting for sprint 8 with the TAs, Roxane, Anthony and Jean-Luc made an extra meeting to fix the issue related to Firebase version inducing our merges to fail.
-Apart from that, we had two stand up meetings as usual, on tuesday and thursday evening, and it went well. Everyone shared their updates, and were able to make a good progress, in a fitting amount of time (the meetings didn't last more than 20 minutes). On top of that, we extended those meetings to help each other with some problems that we could have. And, like every thursday evening, we compare our codes to review the pull requests and merge everything together, while staying in a zoom session to discuss different questions that we could have, as it's easier for us to work together "in live".
+Apart from that, we had two stand up meetings as usual, on Tuesday and Thursday evening, and it went well. Everyone shared their updates, and were able to make a good progress, in a fitting amount of time (the meetings didn't last more than 20 minutes). On top of that, we extended those meetings to help each other with some problems that we could have. And, like every thursday evening, we compare our codes to review the pull requests and merge everything together, while staying in a zoom session to discuss different questions that we could have, as it's easier for us to work together "in live".
 This week, we faced a huge problem that blocked many of us from merging our code: "java.lang.RuntimeException: Uncaught exception in Firebase Database runloop (19.7.0). If you are not already on the latest version of the Firebase SDKs, try updating your dependencies."
 We obviously tried to manually change the version in the build.gradle and manifest, but it didn't work for many of us. Some of us managed to make this pass without changing anything, which let us think that this error might come from Firebase, or the way Cirrus handles Firebase, rather than our code.
 
