@@ -20,11 +20,16 @@
 
 
 
-### Roxane (Scrum master)
+### Roxane
 * * *
+This week I have two task, add a description page for the activity in the unregistered part. Jean-Luc update the layout for the description page, so we discuss together for merge our code. But I have permission problem with my code, and firebase error with cirrus, and Jean-Luc have also firebase error, so we can't merge for the moment.
+My second task is add a feature for see the list of registered activities. So I have add a link for this page in the menu, but I have also the firebase error.
 
+I spend a lot of time for trying understand the permission error, I will ask my team during the stand up meeting some help. 
 
-### Victor
+Next week I will continue to work in the list of activities.
+
+### Victor  (Scrum master)
 * * *
 
 
