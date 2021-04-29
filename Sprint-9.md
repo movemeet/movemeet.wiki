@@ -45,7 +45,7 @@ Next week I will continue to work in the list of activities.
 
 ### Victor  (Scrum master)
 * * *
-
+This week I worked on making the location update in real time. I already started working on that last week, but it wasn't really functionnal, especially in the way the user's location was handled by the app. I also had to refactor the location fetcher code, to make it commun to the main map fragment, the mini map fragment and the gps recording activity. I added a few tests that made the coverage go a bit higher, and I still intend to add some tonight, and try to reach the 80%. I've also started working on the cache for the activities pictures, and I have already a good idea on how I'm going to do it, but it doesn't really work yet.
 
 
 ### Overall team
