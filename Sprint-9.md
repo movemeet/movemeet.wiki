@@ -8,7 +8,7 @@ First of all, we tried with Roxane and Jean-Luc on Friday 23rd of April to fix t
 
 On Wednesday, I questioned Kepler about the Activity class for modifying its constructor in order to integrate the additional field “documentPath”. Here, Kepler gave me a thorough explanation about “constructor overloading”, that was very kind of him! Apart from that I did a couple of pull requests on Thursday for Victor, Roxane and Jean-Luc.
 
-This week, I finally hadn’t the time to extend a lot our test suite. Next week I will try to create more tests (probably using the interface created by Kepler) to improve our code coverage.
+This week, I finally hadn’t the time to extend a lot our test suite. Next week I will try to create more tests (probably using the interface created by Kepler) to improve our code coverage. Additionally, I will also continue documenting some of the activities I initially created.
 
 
 ### Jean-Luc 
