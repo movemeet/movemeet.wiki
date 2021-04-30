@@ -15,7 +15,7 @@ Next week, I will try to improve the activities I created and to orient my devel
 * * *
 I have implemented the home, login and registration pages
 
-the estimated time was slightly higher than the real time but fortunately because many android studio bug slowed me down a lot.
+The estimated time was slightly higher than the real time but fortunately because many android studio bug slowed me down a lot.
 
 Next time, I'll try to take a harder task because even if this one was very interesting, it lacked a bit of challenge
 
