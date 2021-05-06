@@ -11,8 +11,9 @@ This sprint was a bit special and I guess we all worked more than what we expect
 In addition to my upcoming tasks, next week I will try to modify some of my tests that are not yet using Kepler’s abstraction and implement abstraction wherever it will be possible (maybe with an abstraction of Firebase Storage or Firebase Realtime Database).
 
 
-### Jean-Luc 
+### Jean-Luc (Scrum master)
 * * *
+This week I started by going over all the layouts to remove the hardcoded strings and put them in the string.xml document. I also took the opportunity to quickly fix some display problems. After that, I worked with Anthony on the abstraction of RegisterActivity, he also explained me more in detail how firebase works.
 
 
 ### Kepler
@@ -36,7 +37,7 @@ I also take the time for clean my code, and add documentation.
 
 Next week I hope the refactoring will finish, and so I can work on the list of activities.
 
-### Victor  (Scrum master)
+### Victor 
 * * *
 
 
