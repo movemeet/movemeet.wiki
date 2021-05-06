@@ -15,6 +15,10 @@ In addition to my upcoming tasks, next week I will try to modify some of my test
 * * *
 This week I started by going over all the layouts to remove the hardcoded strings and put them in the string.xml document. I also took the opportunity to quickly fix some display problems. After that, I worked with Anthony on the abstraction of RegisterActivity, he also explained me more in detail how firebase works.
 
+This sprint was a bit special and the work required was different from the other sprint but it allowed me to understand more in detail the use of firebase.
+
+For next week, there are still some abstractions to do and it will be necessary to use the new implementation of the navigation made by kepler which allows to avoid the repetitions of code.
+
 
 ### Kepler
 This week was dedicated to refactoring the code according to problems described in the code review. 
