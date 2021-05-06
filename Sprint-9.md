@@ -18,13 +18,12 @@ This week I worked on improving our graphic design for the activity descriptions
 I thought it would be quite fast but there were many subtleties in the layout that slowed me down. So I spent a lot more time than expected and it filled my week. Moreover, I discovered during my tests some bugs in the graphical behaviors of the application that make it not a standard android application. So I started to solve them and next week, I'll probably continue to solve them to make our application look as close as possible to a native android application.
 
 ### Kepler
-***
+* * *
 This week, I began rewriting the parts of our app that used Firebase, so that they would access the backend through the generic interface I created last week. 
 
 One of the main purposes of this rewrite was to have Firebase-independent tests, i.e. be able to mock the backend such that we did not interact with our actual database during testing. For this reason, I had to also adapt tests. However, I made little progress as I encountered several problems related to the structure of our code itself. Some of our accesses to the backend are not visible outside of the function calls and therefore being able to mock the instance. I would say that I underestimated the amount of time it would take to fix this issue.
 
 Due to problems that were highlighted by the code review, we have decided that I would keep going in the direction of rewriting old backend code and adapting old tests, since I am familiar with both Firebase and the new interface. 
-* * *
 
 
 ### Mark
