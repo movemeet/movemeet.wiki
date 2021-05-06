@@ -49,6 +49,8 @@ Next week I hope the refactoring will finish, and so I can work on the list of a
 
 ### Victor 
 * * *
+This week, I've been working on using Firestore abstraction for the maps. But I figured that Firestore was mostly used for the Activities updater, and I had to spend most of my time on the class. I also noticed that this class could have been refactored in many ways, mainly in how I was using the listeners and the callbacks for the map. I also had to spend quite some time on the tests, to make them work for the map given the new abstraction. I think that my classes (main map, mini map, Activities Updater and Location fetcher) are now more pleasant to read. I also added documentation on the classes.
+We still struggle with some tests not passing for unknow reasons (or passing in local, but not on Cirrus), and it's frustrating as we'd like to move forward. I'm also looking forward to starting to work on the cache next week, but I might have to delay again if some abstraction is still required.
 
 
 ### Overall team
