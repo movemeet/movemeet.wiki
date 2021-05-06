@@ -33,6 +33,12 @@ Next week, I will work on removing Firebase reliance from the tests.
 ### Mark
 * * *
 
+This week I was working on refactoring the EditProfileActivity to abstract it from using the Firebase code directly. On top of that, I used the extra time to improve the DistanceCalculator class and enrich the test suite for it.
+
+The time estimates for my own code were more or less realistic, however, that was not the case for the refactoring and abstracting.
+
+Next week, I will get back to working on the Workout feature.
+
 
 ### Roxane
 * * *
