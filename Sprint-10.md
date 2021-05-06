@@ -4,7 +4,11 @@
 
 ### Anthony
 * * *
+o	During this refactoring sprint, I first created a Google Doc document referencing the different bugs discussed with Lei and Dorian last Friday so that we can organize ourselves for solving them in the days to come. On Tuesday, I did a pull request review for the work made by Jean-Luc for having shifted all our hard-coded strings into strings.xml. I also added a few user stories in the sprint backlog (most of them related to new chat functionalities and additional privileges for the sport activity organizer). On Wednesday, we did an extra meeting with Jean-Luc so that I could make the working of Firebase (and its different services) clear to him. We also worked together to implement Firestore abstraction in RegisterActivity and ProfileActivity. I also updated the User class and created different files to properly handle the Kepler’s abstraction for the objects of type User (UserSerializer and FirestoreUserManager) and for the objects of type Message (MessageSerializer). During the whole week, Kepler helped the entire team to understand the concepts of abstraction and how to use his classes. On Thursday, Jean-Luc and I made an extra meeting to work together and exchange information about testing. Here, I prepared additional tests for RegisterActivity and ProfileActivity.
 
+This sprint was a bit special and I guess we all worked more than what we expected in order to attempt to refactor our whole project (package architecture, strings extraction, Firebase abstraction, etc.)
+
+In addition to my upcoming tasks, next week I will try to modify some of my tests that are not yet using Kepler’s abstraction and implement abstraction wherever it will be possible (maybe with an abstraction of Firebase Storage or Firebase Realtime Database).
 
 
 ### Jean-Luc 
