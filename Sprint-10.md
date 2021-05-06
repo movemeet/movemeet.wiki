@@ -25,7 +25,9 @@ In addition to my upcoming tasks, next week I will try to modify some of my test
 
 ### Roxane
 * * *
+This week, I work on the Firebase abstraction for class description activity, main and description for unregistered users. This work were hard to understand, but Kepler create a good documentation, and help us during stand up meeting.
 
+Next week I hope the refactoring will finish, and so I can work on the list of activities.
 
 ### Victor  (Scrum master)
 * * *
