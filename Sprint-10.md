@@ -56,3 +56,5 @@ Next week I hope the refactoring will finish, and so I can work on the list of a
 This week was special for the team because we had to stop our projects to refactor the code using the abstraction done by kepler last week.
 
 This sprint required a big effort from the whole team but everyone gave their best. We can especially thank Kepler for his huge help during the whole sprint, he wrote a detailed document to explain us how to use his implementation. 
+
+To help each other and succeed in this big step, we had a meeting every night from Monday to Thursday. Where everyone could explain their problems and if problems persisted, Kepler would unblock us with his knowledge of his Abstraction.
