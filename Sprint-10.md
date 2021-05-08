@@ -21,13 +21,13 @@ For next week, there are still some abstractions to do and it will be necessary 
 
 
 ### Kepler
+* * *
 This week was dedicated to refactoring the code according to problems described in the code review. 
 Since I was the one who created the classes for a generic backend interface, I created a document explaining the classes and how to use them so that my teammates could have a reference. Furthermore, we held several meetings throughout the week during which I further explained how to use the classes to the team, and we solved problems that arose together.
 
 Aside from the team effort, I added documentation to classes that I wrote and refactored them to use the new generic interface. I also wrote new classes (BackendInterfaceProvider and AuthentificationProvider) which would allow us to mock backend services in the future so as to not have to rely on online Firebase services.
 
 Next week, I will work on removing Firebase reliance from the tests.
-* * *
 
 
 ### Mark
