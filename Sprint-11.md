@@ -2,7 +2,7 @@
 * * *
 
 
-### Anthony
+### Anthony (Scrum master)
 * * *
 
 
