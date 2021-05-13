@@ -30,7 +30,12 @@ Next week, I will continue working on tests to make sure we can test as much of 
 
 ### Roxane
 * * *
+This week my task was to finish the abstraction on the class description, and improve the test coverage in this class.
+Wednesday, with Anthony we fix an error in the description for get the participant id, and I make a pull request for fix this bug in the main.
 
+My time estimate was a bit bad, because I had some bugs with my test, so it takes my a lot of time.
+
+Next week, I hope, I can start to work in the last feature, for display the list of registered activity.
 
 ### Victor 
 * * *
