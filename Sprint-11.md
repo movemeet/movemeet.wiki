@@ -27,6 +27,9 @@ Next week, I will continue working on tests to make sure we can test as much of 
 ### Mark
 * * *
 
+This week I have completed the refactoring of EditProfileActivity and merged it with the main branch. I was also able to merge a very old pull request that featured UserDatabase. My time estimate for this part was not realistic because this old code had a lot of conflicts with the new structure of the project and required a lot of rewriting. Finally, I worked on adding new tests for other parts of the code to improve the test coverage.
+
+Next week, I am planning on integrating other parts of my code into the main branch, such as Workouts.
 
 ### Roxane
 * * *
