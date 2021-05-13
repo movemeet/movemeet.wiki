@@ -16,6 +16,11 @@ Next week I will certainly try to implement few new features and rather above al
 
 
 ### Kepler
+This week, I worked on removing the Firebase component from the UploadActivityActivityTest, to prepare for removal of the Firebase component from all other tests.
+
+This proved much harder than anticipated, as Mockito mocks were no longer enough and I had to use spies to properly test the class. I had a hard time trying to find a way to use them easily so as to not overcomplicate the testing. This meant that I spent too much time on this single test class, when I would have liked to refactor many more test classes.
+
+Next week, I will continue working on tests to make sure we can test as much of the code as possible, now that I have a better understanding of how to test classes in-depth. If I have time, I will also go back to my original task of better integrating the GPS recording into the app.
 * * *
 
 
