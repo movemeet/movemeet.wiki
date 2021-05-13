@@ -4,6 +4,11 @@
 
 ### Anthony (Scrum master)
 * * *
+o	On Friday, I did (just out of curiosity) an extra meeting with Victor so that he can explain to me in outline how he proceeds to retrieve the list of the most recent activities and how he uses the “LocationProvider” to retrieve the user's GPS position in real time. On Wednesday, Roxane and I did an extra meeting to fix a bug related to the name of a field for the “activities” collection in Firebase Firestore (the field participantId was written as participantsId (with an “S”) in our app). For this, I did a useful review on Wednesday for Roxane’s pull request to explain to the other team members where this bizarre error came from. On Wednesday evening, I did a third extra meeting (right after our regular standup meeting with the whole team) with Jean-Luc and Kepler to help them fix a problem related to old tests that suddenly didn’t pass anymore (among others in ProfileActivityTest and EditProfileActivityTest). In addition to my refactoring abstraction job during this week, I solved an important bug related to merged text and image messages in the chat.
+
+My time estimate for this sprint was pretty accurate, despite the fact that I spent quite a bit of extra time supporting my fellow students. Apart from that, as the Scrum master for this sprint, I planned the demo quite early, which allowed me to refine the pitch and the scenario of the demo.
+
+Next week I will certainly try to implement few new features and rather above all concentrate on the bugs to fix that we have listed in a Google Docs Document. I will also improve our code coverage with useful tests wherever I can based on the Code Climate visualization.
 
 
 ### Jean-Luc
@@ -28,3 +33,8 @@
 
 ### Overall team
 * * *
+For the second week in a row, we all worked on increasing our test coverage and implementing Firebase abstractions wherever we managed to do it (⚠️ while keeping in mind that our top priority is of course not to break our app!). This implies that we have not implemented any new features for the moment (from the outside, our app is still pretty much in the same state since two weeks). So this sprint was not easy and we all worked hard to improve our project. Some parts of the code (namely the one dealing with images stored in Firebase Storage) could unfortunately not be abstracted for the moment at least. However, every calls to Firebase Firestore and Firebase Realtime Database could be modified based on our abstract classes and interfaces. To achieve this, despite the challenges we faced, we pulled together and collaborated in a friendly and professional atmosphere. In fact, we did three standup meetings (Monday, Wednesday and Thursday).
+
+One important point to note about this sprint is that we were finally able to get rid of our “Firebase Database runloop (19.7.0)” error that systematically made the tests fail on Cirrus and prevented us from merging with the main branch (this was achieved by removing some of our navigation related tests). Thanks to this, we were again able to access the lines covered by the tests on Code Climate (which was very useful to spot the parts of code still to be tested).
+
+Most importantly, as the semester comes slowly but surely to an end, we will have to seriously discuss (among the team, but also with the TAs) where to put the priority for the last three weeks.
