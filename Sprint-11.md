@@ -41,6 +41,9 @@ Next week, I hope, I can start to work in the last feature, for display the list
 
 ### Victor 
 * * *
+This week, I have finalized my PR for the Firestore abstraction in the Activities Updater. I've also worked on improving the tests for the map to higher up the coverage. Since Cirrus never loads the Googlemap, and since our app heavily uses googlemap's features, this has been quite a struggle. I've been able to cover the map callbacks by directly calling them in the tests, instead of having to wait for the googlemap to be ready (since it would never be ready, as Cirrus won't load it). I had to change a few things to make that possible, for instance I had to take in consideration that those methods can only be called on the main UI thread. I've also offered my help to test other classes, such as the Navigation class and the backend classes.
+The time estimate was good, but I didn't manage to get as much coverage as I wanted to.
+Next week, I'll focus on finishing the cache for the activity pictures, and add other tests if I have time.
 
 
 ### Overall team
