@@ -13,7 +13,11 @@ Next week I will certainly try to implement few new features and rather above al
 
 ### Jean-Luc
 * * *
+This week I mainly worked on the navigation to use the class that kepler made to remove duplicate code for the menu creation.
 
+There were many more problems than expected mainly because of random merge, the merge returned conflicts and files that were not on either of the two branches to merge. I had to restart the work several times and many tests did not pass anymore which made me lose time again.
+
+Next week, I will try to make some tests and maybe start to solve some bugs detected during the tests.
 
 ### Kepler
 * * *
