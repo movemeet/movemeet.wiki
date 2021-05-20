@@ -12,6 +12,11 @@ Next week I will focus on the priorities we will discuss with the team to ensure
 
 ### Jean-Luc
 * * *
+As planned, this week I finished refactoring the navigation which also allowed me to test it well and increase the coverage considerably. The estimated time to do this was quite good but slightly too low. I was then able to work on a small refactor in the logic of our onCreate method which allows to avoid some bugs concerning a user who can be null.
+
+I started earlier in the week to work on SDP which allowed me to review earlier and to distribute my hours better over the week.
+
+Next week, I will work on the uploadActivity layout to have a better visual than the current one.
 
 ### Kepler
 * * *
