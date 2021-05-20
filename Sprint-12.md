@@ -21,11 +21,11 @@ Next week I will focus on the priorities we will discuss with the team to ensure
 
 ### Roxane (scrum master)
 * * *
-This week, I work for the new feature, the list of registered activities. I have to change the user in Firestore database, and the model user, for make it easier. I also do a layout for display this list of activities.
+This week, I work for the new feature, the list of registered activities. I split it in two tasks, get and set this list and make the layout. I have to change the user in Firestore database, and the model user, for make it easier and faster. I also do a layout for display this list of activities.
 
-I had some problem with some tests in other activity, so it takes my some time to understand how fix it.
+My time estimate for this week was reasonably correct, but I had some problem with some tests in other activity, so it takes my some time to understand how fix it.
 
-For next week, I will make the link between the activity and the layout, and add some test.
+For next week, I will make the link between the two tasks, and add some test.
 
 ### Victor 
 * * *
