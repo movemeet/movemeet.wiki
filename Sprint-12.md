@@ -24,6 +24,13 @@ Next week, I will work on the uploadActivity layout to have a better visual than
 ### Mark
 * * *
 
+This week I worked on merging my older code and implementing the Workout feature.
+I have also modified the tests of my classes as it was suggested by some of my teammates in the Pull Request reviews. 
+
+My time estimates for writing new tests was accurate, but not for the code merging, since there were some conflicts with the changes regarding the Navigation.
+
+Next week, I am planning on writing tests for the Workouts.
+
 ### Roxane (scrum master)
 * * *
 This week, I work for the new feature, the list of registered activities. I split it in two tasks, get and set this list and make the layout. I have to change the user in Firestore database, and the model user, for make it easier and faster. I also do a layout for display this list of activities.
