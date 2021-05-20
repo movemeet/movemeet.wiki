@@ -10,10 +10,8 @@ My time estimate for this week was reasonably correct considering the fact that 
 
 Next week I will focus on the priorities we will discuss with the team to ensure the proper functioning of the app but also the satisfaction of the requirements (i.e. working on the test coverage, surely helping Victor with the local cache, implementing my remaining backlog tasks and frozen sprint tasks, etc.).
 
-
 ### Jean-Luc
 * * *
-
 
 ### Kepler
 * * *
@@ -21,15 +19,20 @@ Next week I will focus on the priorities we will discuss with the team to ensure
 ### Mark
 * * *
 
-
-### Roxane (Scrum master)
+### Roxane (scrum master)
 * * *
+This week, I work for the new feature, the list of registered activities. I have to change the user in Firestore database, and the model user, for make it easier. I also do a layout for display this list of activities.
 
+I had some problem with some tests in other activity, so it takes my some time to understand how fix it.
+
+For next week, I will make the link between the activity and the layout, and add some test.
 
 ### Victor 
 * * *
 
 
-
 ### Overall team
 * * *
+This week we made 3 stand up meeting : Monday, Wednesday and Thursday. Monday and Wednesday we show our work and discuss about some commons test failure. As usual, Thursday we merge together and help those who have problems.
+We also spend time in code coverage, and we finally exceeded 80%.
+For the abstraction, realtime database is almost finished, and the navigation bar too.
