@@ -19,6 +19,11 @@ I started earlier in the week to work on SDP which allowed me to review earlier 
 Next week, I will work on the uploadActivity layout to have a better visual than the current one.
 
 ### Kepler
+This week, I worked on linking the GPS recording data that the user can generate with the specific Activity that prompted the recording. I also spoke with some of my teammates to hunt down some bugs that were hampering our progress.
+
+Linking the GPS data to the Activity was more or less trivial, and I was able to adapt the previous code and tests to work with the new code. However, I was held back from merging by other tests unrelated to the GPS recording. I have not yet found the solution to all the test failures, but I assume it is due to some tests not being self-contained and detrimentally interacting with other tests.
+
+Next week, I will make sure that the user can display the stats from their recording and will continue hunting bugs.
 * * *
 
 ### Mark
