@@ -46,6 +46,8 @@ For next week, I will make the link between the two tasks, and add some test.
 
 ### Victor 
 * * *
+This week, I've been working on the cache for the activity pictures. I've had a meeting on Tuesday with Anthony to discuss the implementation of Firebase storage's abstraction, and how it relates to the cache. I struggled with how the directories were created and stored on local, as well as the refactoring of the permission checkers. I've managed to make the cache work with the new abstraction and the image handler (that loads and uploads images from/to the database) but I didn't have the time to add tests, so I decided to wait for next week before merging my code. I also found a bug in the firestore database that prevented the new activities from displaying on the map. I think my time estimation is good, and that we'll be able to implement all the features that we want, as well as having a robust code by next week. However, I wonder if we will have time to clean some parts of the code that still look a bit messy in my opinion.
+Next week, I will work on the cache tests and merge my code, as well as trying to refactor the code in the best possible way and adding missing comments.
 
 
 ### Overall team
