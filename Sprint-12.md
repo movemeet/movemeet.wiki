@@ -35,4 +35,4 @@ For next week, I will make the link between the activity and the layout, and add
 * * *
 This week we made 3 stand up meeting : Monday, Wednesday and Thursday. Monday and Wednesday we show our work and discuss about some commons test failure. As usual, Thursday we merge together and help those who have problems.
 We also spend time in code coverage, and we finally exceeded 80%.
-For the abstraction, realtime database is almost finished, and the navigation bar too.
+For the abstraction, realtime database is finished, Firebase Storage and the navigation bar too.
