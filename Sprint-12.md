@@ -37,7 +37,7 @@ My time estimates for writing new tests was accurate, but not for the code mergi
 
 Next week, I am planning on writing tests for the Workouts.
 
-### Roxane (scrum master)
+### Roxane (Scrum master)
 * * *
 This week, I work for the new feature, the list of registered activities. I split it in two tasks, get and set this list and make the layout. I have to change the user in Firestore database, and the model user, for make it easier and faster. I also do a layout for display this list of activities.
 
