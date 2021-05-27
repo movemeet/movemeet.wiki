@@ -47,3 +47,11 @@ Next week I will work for make the link with the layout and finish this feature.
 
 ### Overall team
 * * *
+
+This sprint was mostly dedicated to improving the overall quality-of-life features of our app. We have added major improvements to the GPS feature of the app, such as the GPS statistics. We have also worked on improving the layouts of the various activities of our app and the UI in general.
+
+As for the code itself, we have continued abstracting away the Firebase-specific features and making our codebase more backend-agnostic. We have improved the tests by fixing the ones that are broken and adding new ones that model the users' behavior more thoroughly.
+
+We have had 3 stand-up meetings on Monday, Wednesday and Thursday. Everyone was able to discuss their progress with others and work on the bugs that arose along the way.
+
+The next and final sprint will be dedicated to polishing the code and making a captivating demo for the Battle of the Apps.
