@@ -16,7 +16,11 @@ Next week, I plan mainly to finish implementing the “delete account” feature
 ### Jean-Luc
 * * *
 
+This week, I mainly worked on the UI and on the bugs of some buttons to have an application more resembling a native android application in behavior and design.
 
+My estimated time was pretty good this week but with the end of the semester coming up and exams next week, it was a little hard to get organized between revisions and the project.
+
+Next week, we will all polish the app to finalize it and prepare the video for the battle of the app
 ### Kepler
 * * *
 
