@@ -18,6 +18,11 @@ Next week, I plan mainly to finish implementing the “delete account” feature
 
 
 ### Kepler
+This week, I worked on merging my branch from last week (which I could not do because of failing tests, seemingly unrelated to my code), along with modifying the ActivityDescriptionActivity to display GPS recording data when applicable.
+
+Fortunately, thanks to Anthony’s help, I was quickly able to understand why my tests were failing – I was not correctly setting up and tearing down my tests, and this was affecting subsequent tests. I was also able to more or less easily create the needed elements in the layout to display the GPS recording data appropriately, although due to lack of time I was not able to write test as much of the new code as I would have liked to.
+
+Next week, as it will be our last, I will help my team create the video for the Battle of the Apps and try to make the code as best it can be before submitting the project.
 * * *
 
 
