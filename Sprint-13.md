@@ -47,7 +47,8 @@ Next week I will work for make the link with the layout and finish this feature.
 
 ### Victor 
 * * *
-
+This week, I've been working on resolving a few bugs with the cache. I also made a PR to make sure the activities on the map are always up to date with the database, by refetching the activities everytime the map is resumed. This way, when registering to an activity, and going back to the map and back to the description again, the description is updated as well. I also started working on the optimization, using listeners on the database, to prevent having to always refetch all activities (which is not optimized). I intend to finish that next week, and make a last reread of the whole codebase.
+The time estimate was good, and I have the feeling that I finally have a good grasp on how to manage my time during a sprint.
 
 
 ### Overall team
