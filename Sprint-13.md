@@ -29,6 +29,11 @@ Next week, we will all polish the app to finalize it and prepare the video for t
 ### Mark (Scrum master)
 * * *
 
+This week I continued working on the Workout feature. Unfortunately, due to the increased workload for other courses, I was not able to finalize all of the features that I envisioned. 
+
+My time estimates were not very realistic. I ran into a lot of bugs with the UI (layouts).
+
+Next week, I will work on polishing the Workout feature by writing exhaustive tests and improving the code quality and readability. I will also help my teammates with working on our demo for the Battle of the Apps.
 
 
 ### Roxane
