@@ -22,6 +22,7 @@ Finally, I want again to thank the SDP staff and Prof. Candea for allowing me to
 
 ### Jean-Luc
 * * *
+This week was dedicated to finish the app for the final render and make the video for the battle of the app. Everyone worked a lot at the same time for this in zoom. This course is quite challenging but is really fun and allows us to learn the scrum methods that will be really useful for project management. The team discovered itself as we went along and the whole team was really cool. Despite the fact that the semester was entirely online, it allowed me to meet new friends with whom I hope to share a real non-virtual moment soon.
 
 ### Kepler (Scrum master)
 * * *
