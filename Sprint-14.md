@@ -35,6 +35,8 @@ Finally, I want again to thank the SDP staff and Prof. Candea for allowing me to
 
 ### Roxane
 * * *
+This week I create a splash screen for the battle of the app. I also clean the code and refactor the code with the good format.
+I enjoyed this course and I learned a lot. The team was really nice, I meet new friends and I hope we will see each other soon !
 
 ### Victor 
 * * *
