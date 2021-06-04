@@ -30,7 +30,11 @@ Finally, I want again to thank the SDP staff and Prof. Candea for allowing me to
 
 ### Mark
 * * *
+This week I finalized my work on the Workout feature.
 
+I ran into a lot of bugs and merge conflicts, but luckily I was able to submit my work and have it approved.
+
+Working on the SDP project has been a valuable experience: I learned a lot and working with my team was a pleasure.
 
 
 ### Roxane
