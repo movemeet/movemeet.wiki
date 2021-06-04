@@ -39,6 +39,9 @@ Finally, I want again to thank the SDP staff and Prof. Candea for allowing me to
 ### Victor 
 * * *
 
+This week, I've been working on optimizing the way the activities are updated on the map. Before, all activities were fetched again, and the markers were replaced, everytime the map is refreshed. Obviously, this doesn't scale at all when there are a lot of activities to display, and creates unecessary traffic. The way I optimized it was by setting a snpashot listener on every activity doc when fetching the activities for the first time. This way, when the doc is updated in the database, the listener is notified. This listener, when notified, retreives the marker corresponding to the activity (in a hashamp), and replace a ney marker with a tag containing the updated version of the activity. This way, the map changes only when an activity is updated, and only one marker is modified. I also added some permission checks when accessing the image gallery. Finally, I did a rereading of the code, to make sure everything looked consistent, and removed every useless comments and TODO. I also started discuss with the others how we were going to handle the presentation for the battle of the apps.
+
+Overall, It has been a nice experience, I made new friends and I'm proud of the result we have that, in my opinion, looks really good.
 
 ### Overall team
 * * *
